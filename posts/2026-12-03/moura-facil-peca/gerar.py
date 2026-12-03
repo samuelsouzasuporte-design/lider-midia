@@ -35,7 +35,7 @@ body{{width:{W}px;height:{H}px;overflow:hidden;position:relative;font-family:Int
 .url{{position:absolute;left:40px;right:40px;top:{(1290 if st else 975)}px;text-align:center;color:#fff}}
 .url small{{font:700 {32*k}px BC;letter-spacing:6px;color:#ffd400}}
 .url div{{font:italic 900 {(160 if st else 112)}px/.95 BC;white-space:nowrap;letter-spacing:-1px}}
-.url div span{{color:#ffd400}} .url em{{font-size:120px;color:#ffd400}}
+.url div span{{color:#ffd400}} .url em{{font-size:{70 if st else 64}px;font-style:italic;color:#ffd400}}
 .chips{{position:absolute;left:40px;right:40px;top:{(1695 if st else 1150)}px;display:flex;justify-content:center;gap:16px}}
 .chip{{border:2px solid #ffd400;color:#fff;border-radius:40px;padding:10px 24px;font:700 {26*k if st else 24}px Inter}}
 .zap{{position:absolute;left:0;right:0;bottom:{60 if st else 40}px;display:flex;justify-content:center;align-items:center;gap:18px;color:#fff}}
@@ -48,7 +48,7 @@ body{{width:{W}px;height:{H}px;overflow:hidden;position:relative;font-family:Int
 <div class=sn>Bateria Moura<i>para o seu carro</i></div><div class=btn>PEDIR AGORA</div></div></div>
 <div class=cur>👆</div>
 <div class=side><div class=st><b>1</b><span>Entra no site</span></div><div class=st><b>2</b><span>Escolhe a bateria do seu carro</span></div><div class=st><b>3</b><span>Recebe com instalação grátis</span></div></div>
-<div class=url><small>ACESSE</small><div>{'<em>www.</em><br>' if st else 'www.'}mourafacil<span>.com</span></div></div>
+<div class=url><small>ACESSE</small><div>{'<em>www.</em><br>' if st else '<em>www.</em>'}mourafacil<span>.com</span></div></div>
 <div class=chips><div class=chip>Moura em até 10x sem juros</div><div class=chip>Entrega e instalação grátis</div></div>
 <div class=zap>{ZAP}<div><small>PREFERE O ZAP? CHAMA A LÍDER</small><b>(88) 9.8865-5130</b></div></div>
 <div class=end>Rua Deolino Barreto, 860 · Centro · Crateús/CE</div>
