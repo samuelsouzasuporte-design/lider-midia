@@ -47,7 +47,7 @@ body{{width:{W}px;height:{H}px;overflow:hidden;position:relative;font-family:Int
 <div class=phone><div class=scr><div class=sh>moura <b>fácil</b></div><div class=sb></div>
 <div class=sn>Bateria Moura<i>para o seu carro</i></div><div class=btn>PEDIR AGORA</div></div></div>
 <div class=cur>👆</div>
-<div class=side><div class=st><b>1</b><span>Entra no site</span></div><div class=st><b>2</b><span>Escolhe a bateria do seu carro</span></div><div class=st><b>3</b><span>Recebe com instalação grátis</span></div></div>
+<div class=side><div class=st><b>1</b><span>Entra no site</span></div><div class=st><b>2</b><span>Escolhe a bateria do seu carro</span></div><div class=st><b>3</b><span>Entrega e instalação em até 50 minutos</span></div></div>
 <div class=url><small>ACESSE</small><div>{'<em>www.</em><br>' if st else '<em>www.</em>'}mourafacil<span>.com</span></div></div>
 <div class=chips><div class=chip>Moura em até 10x sem juros</div><div class=chip>Entrega e instalação grátis</div></div>
 <div class=zap>{ZAP}<div><small>PREFERE O ZAP? CHAMA A LÍDER</small><b>(88) 9.8865-5130</b></div></div>
