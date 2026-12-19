@@ -51,7 +51,7 @@ body{{width:1080px;height:1920px;overflow:hidden;position:relative;font-family:I
 <div class=k><small>{quando}</small><img class=ev src="{ev}"><p>DOMINGO <b>20/12</b> · BAR DO LINO · CRATEÚS</p></div>
 <div class=eq>{bars}</div>
 <div class=mid><h2>{dia}</h2></div>
-<div class=tt>TODO TIPO DE BATERIA</div><div class=tipos><span>CARRO</span><span>MOTO</span><span>MOTO ELÉTRICA</span><i class=br></i><span>CAMINHÃO</span><span>SOM</span><span>NOBREAK</span></div><div class=card><div class=q>Som no talo e a bateria pediu arrego?<br>Pneu furou na volta?</div>
+<div class=tt>TODO TIPO DE BATERIA</div><div class=tipos><span>CARRO</span><span>MOTO</span><span>MOTO ELÉTRICA</span><i class=br></i><span>CAMINHÃO</span><span>SOM</span><span>NOBREAK</span></div><div class=card><div class=q>Som no talo e a bateria pediu arrego?</div>
 <div class=p>{ZAP}<div><small>PLANTÃO NO WHATSAPP · A GENTE RESPONDE</small><div class=n>(88) 9.8865-5130</div></div></div></div>
 <div class=foot>Chama no zap e diz que viu no Instagram 📲</div>
 </body></html>"""
