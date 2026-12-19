@@ -25,24 +25,25 @@ body{{width:1080px;height:1920px;overflow:hidden;position:relative;font-family:I
 .k h1{{font:italic 900 196px/.82 BC;margin-top:18px;text-transform:uppercase;letter-spacing:-2px;text-shadow:0 0 40px #b34dff,0 8px 0 #3d0a7a}}
 .k h1 span{{color:#ffd400}}
 .k p{{font:700 38px BC;letter-spacing:4px;margin-top:4px;color:#fff}} .k p b{{color:#ffd400}}
-.eq{{position:absolute;left:60px;right:60px;top:985px;height:270px;display:flex;gap:12px;align-items:flex-end;justify-content:center}}
+.eq{{position:absolute;left:60px;right:60px;top:975px;height:240px;display:flex;gap:12px;align-items:flex-end;justify-content:center}}
 .bar{{width:58px;display:flex;flex-direction:column;gap:6px;position:relative}}
 .bar b{{width:24px;height:10px;margin:0 auto;background:#5a2a8a;border-radius:3px 3px 0 0}}
-.bar i{{display:block;height:17px;border-radius:5px}}
+.bar i{{display:block;height:15px;border-radius:5px}}
 .bolt{{position:absolute;left:50%;top:860px;transform:translateX(-50%);font-size:0}}
-.mid{{position:absolute;left:0;right:0;top:1265px;text-align:center}}
+.mid{{position:absolute;left:0;right:0;top:1222px;text-align:center}}
 .mid h2{{font:italic 900 92px/.95 BC;text-transform:uppercase}} .mid h2 span{{color:#ffd400}}
-.tipos{{position:absolute;left:30px;right:30px;top:1418px;display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:nowrap}}
+.tipos{{position:absolute;left:30px;right:30px;top:1372px;display:flex;justify-content:center;align-items:center;gap:10px 12px;flex-wrap:wrap}}
 .tipos span{{font:italic 900 38px BC;background:#ffd400;color:#12002a;padding:4px 16px;border-radius:10px}}
-.tt{{position:absolute;left:0;right:0;top:1368px;text-align:center;font:700 32px BC;letter-spacing:6px;color:#fff}}
+.tt{{position:absolute;left:0;right:0;top:1325px;text-align:center;font:700 32px BC;letter-spacing:6px;color:#fff}}
+.tipos .br{{flex-basis:100%;height:0}}
 .tipos .t{{background:none;color:#fff;font:700 30px BC;letter-spacing:2px;padding:0 4px}}
-.card{{position:absolute;left:44px;right:44px;top:1500px;background:linear-gradient(135deg,#6a12c9,#c13cff);color:#fff;border-radius:30px;padding:26px 30px 24px;box-shadow:0 0 0 6px #0a0016,0 0 0 10px #e98bff,0 0 70px #c13cff88}}
+.card{{position:absolute;left:44px;right:44px;top:1530px;background:linear-gradient(135deg,#6a12c9,#c13cff);color:#fff;border-radius:30px;padding:26px 30px 24px;box-shadow:0 0 0 6px #0a0016,0 0 0 10px #e98bff,0 0 70px #c13cff88}}
 .card .n{{color:#ffd400}} .card .p{{border-top-color:#ffffff55!important}} .card svg{{background:#ffd400;border-radius:50%;padding:8px}}
-.card .q{{font:italic 900 58px/.95 BC;text-transform:uppercase}}
+.card .q{{font:italic 900 52px/.95 BC;text-transform:uppercase}}
 .card .p{{display:flex;align-items:center;gap:18px;margin-top:16px;border-top:3px dashed #12002a55;padding-top:16px}}
 .card svg{{width:74px;flex:none}}
 .card small{{display:block;font:700 26px BC;letter-spacing:3px}}
-.card .n{{font:italic 900 74px/1 BC}}
+.card .n{{font:italic 900 68px/1 BC}}
 .foot{{position:absolute;left:0;right:0;bottom:22px;text-align:center;font:600 25px Inter;color:#e3c6ff}}
 </style></head><body><div class=bg></div>
 <div class=beam style="left:60px;transform:rotate(18deg)"></div><div class=beam style="left:410px;transform:rotate(-4deg);opacity:.7"></div><div class=beam style="right:60px;transform:rotate(-20deg)"></div>
@@ -50,7 +51,7 @@ body{{width:1080px;height:1920px;overflow:hidden;position:relative;font-family:I
 <div class=k><small>{quando}</small><img class=ev src="{ev}"><p>DOMINGO <b>20/12</b> · BAR DO LINO · CRATEÚS</p></div>
 <div class=eq>{bars}</div>
 <div class=mid><h2>{dia}</h2></div>
-<div class=tt>TODO TIPO DE BATERIA</div><div class=tipos><span>CARRO</span><span>MOTO</span><span>MOTO ELÉTRICA</span><span>CAMINHÃO</span><span>SOM</span></div><div class=card><div class=q>Som no talo e a bateria pediu arrego? Pneu furou na volta?</div>
+<div class=tt>TODO TIPO DE BATERIA</div><div class=tipos><span>CARRO</span><span>MOTO</span><span>MOTO ELÉTRICA</span><i class=br></i><span>CAMINHÃO</span><span>SOM</span><span>NOBREAK</span></div><div class=card><div class=q>Som no talo e a bateria pediu arrego?<br>Pneu furou na volta?</div>
 <div class=p>{ZAP}<div><small>PLANTÃO NO WHATSAPP · A GENTE RESPONDE</small><div class=n>(88) 9.8865-5130</div></div></div></div>
 <div class=foot>Chama no zap e diz que viu no Instagram 📲</div>
 </body></html>"""
