@@ -61,5 +61,5 @@ with sync_playwright() as p:
     b=p.chromium.launch()
     for k,(q,d) in V.items():
         os.makedirs(k,exist_ok=True); h=f'{k}/s.html'; open(h,'w').write(page(d,q))
-        pg=b.new_page(viewport={'width':1080,'height':1920}); pg.goto('file://'+D+'/'+h); pg.wait_for_timeout(600); pg.screenshot(path=f'{k}/story.jpg',type='jpeg',quality=93); os.remove(h)
+        pg=b.new_page(viewport={'width':1080,'height':1920}); pg.goto('file://'+D+'/'+h); pg.wait_for_timeout(600); pg.screenshot(path=f'{k}/story.jpg',type='jpeg',quality=93); pg.screenshot(path=f'{k}/crateus-sound-{k}.png'); os.remove(h)
     b.close()
