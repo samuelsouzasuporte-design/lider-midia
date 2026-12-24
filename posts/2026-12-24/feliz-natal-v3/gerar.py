@@ -10,8 +10,8 @@ def page(W,H,st):
     bokeh=''.join(f'<i style="left:{random.randint(-40,W)}px;top:{random.randint(-40,H)}px;width:{s}px;height:{s}px;opacity:{random.uniform(.05,.22):.2f}"></i>' for s in [random.randint(20,110) for _ in range(34)])
     spark=''.join(f'<b style="left:{random.randint(0,W)}px;top:{random.randint(0,H)}px;font-size:{random.randint(12,30)}px;opacity:{random.uniform(.4,1):.2f}">✦</b>' for _ in range(40))
     # bolas: (foto, pos, cx, fio_y, diametro)
-    if st: bolas=[('loja-fachada-05-moto-entrega.jpg','center 55%',540,330,430),('servico-instalacao-04.jpg','center 40%',210,140,250),('entrega-moto-04-funcionario.jpg','center 45%',870,190,250)]
-    else:  bolas=[('loja-fachada-05-moto-entrega.jpg','center 55%',540,240,330),('servico-instalacao-04.jpg','center 40%',200,90,190),('entrega-moto-04-funcionario.jpg','center 45%',880,130,190)]
+    if st: bolas=[('pneu-carro-29-estoque-goodyear-dunlop-grandtrek.jpg','center 50%',540,330,430),('bateria-moto-07-moura-6ah.jpg','center 55%',210,140,250),('pneu-moto-24-vipal-michelin-paredao-goodyear.jpg','center 65%',870,190,250)]
+    else:  bolas=[('pneu-carro-29-estoque-goodyear-dunlop-grandtrek.jpg','center 50%',540,240,330),('bateria-moto-07-moura-6ah.jpg','center 55%',200,90,190),('pneu-moto-24-vipal-michelin-paredao-goodyear.jpg','center 65%',880,130,190)]
     bh=''
     for f,pos,cx,fy,d in bolas:
         bh+=f'<div class=fio style="left:{cx-1}px;height:{fy}px"></div>'
