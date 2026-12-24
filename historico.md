@@ -85,3 +85,4 @@
 - 24/12 14:29: dono pediu nas bolas pneu de moto, bateria de moto e pneu de carro → v3 agora usa bateria-moto-07-moura-6ah (esq.), pneu-carro-29-estoque-goodyear-dunlop-grandtrek (centro), pneu-moto-24-vipal-michelin-paredao-goodyear (dir.). Aguardando aprovação.
 - 24/12 14:30: dono pediu as fotos de antes + as novas → v3 com 7 bolas: instalação, bateria de moto, pneu de moto, baú da moto (em cima); pneu de carro, fachada com a moto (centro, grande), bateria de carro bateria-carro-24 (embaixo). Aguardando aprovação.
 - 24/12 14:33: dono APROVOU a v3 (7 bolas). AGENDADO: Story PARADO 24/12 18:00 (id 484548383) e FEED 25/12 10:00 com legenda (id 484548450; pergunta 'Vai passar o Natal onde?', hashtags no 1º comentário). Cara da Líder/Natal, sem horário nem promoção.
+- 24/12 14:34: dono pediu 'faça tudo hoje agora' → Story movido para 24/12 14:38 (id 484549182) e FEED movido para 24/12 14:39 (id 484549257). Nada mais de Natal agendado para 25/12.
