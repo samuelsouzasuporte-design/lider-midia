@@ -12,7 +12,7 @@ def main():
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import musica_seed; seed = str(musica_seed.proxima(os.path.basename(sys.argv[2])))
     tmp = tempfile.mkdtemp()
     wav = os.path.join(tmp, 'm.wav')
-    subprocess.run([sys.executable, os.path.join(AQUI, 'reels', 'musica.py'), wav, seed], check=True, stdout=subprocess.DEVNULL)
+    subprocess.run([sys.executable, os.path.join(AQUI, 'reels', 'forro.py'), wav, seed], check=True, stdout=subprocess.DEVNULL)
     D, FPS = 7, 30
     N = D * FPS
     vf = (

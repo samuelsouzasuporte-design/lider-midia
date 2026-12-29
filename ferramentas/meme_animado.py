@@ -43,7 +43,7 @@ def zoom(img, s, dx=0, dy=0):
 
 def sons(seed, tmp):
     wav = os.path.join(tmp, 'm.wav')
-    subprocess.run([sys.executable, os.path.join(AQUI, 'reels', 'musica.py'), wav, str(seed)], check=True, stdout=subprocess.DEVNULL)
+    subprocess.run([sys.executable, os.path.join(AQUI, 'reels', 'forro.py'), wav, str(seed)], check=True, stdout=subprocess.DEVNULL)
     sr, m = wavfile.read(wav); m = m.astype(np.float32)
     if m.ndim == 1: m = np.stack([m, m], 1)
     m /= (np.abs(m).max() + 1e-9)
